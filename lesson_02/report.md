@@ -6,13 +6,13 @@
 
 Репозиторий: [[[ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ](https://github.com/Azalka0-0/project-management/tree/main)]]
 
-Проект: [[ССЫЛКА_НА_СВОЙ_ПРОЕКТ_БИТРИКС24]]
+Проект: [[ССЫЛКА_НА_СВОЙ_ПРОЕКТ_БИТРИКС24](https://b24-wjpdsg.bitrix24.ru/workgroups/?c_element=left_menu&c_section=live_feed)]
 
-Задача 1: [[ССЫЛКА_НА_ЗАДАЧУ_О_ПРАВИЛАХ]]
+Задача 1: [[ССЫЛКА_НА_ЗАДАЧУ_О_ПРАВИЛАХ](https://b24-wjpdsg.bitrix24.ru/workgroups/group/6/tasks/task/view/16/)]
 
-Задача 2: [[ССЫЛКА_НА_ЗАДАЧУ_О_КАРТОЧКЕ]]
+Задача 2: [[ССЫЛКА_НА_ЗАДАЧУ_О_КАРТОЧКЕ](https://b24-wjpdsg.bitrix24.ru/workgroups/group/6/tasks/task/view/18/)]
 
-Задача 3: [[ССЫЛКА_НА_ЗАДАЧУ_О_ПРОВЕРКАХ]]
+Задача 3: [[ССЫЛКА_НА_ЗАДАЧУ_О_ПРОВЕРКАХ](https://b24-wjpdsg.bitrix24.ru/workgroups/group/6/tasks/task/view/20/)]
 
 ## Скриншоты
 
